@@ -1,0 +1,19 @@
+/* Just add this anywhere in your CSS */
+* {
+  scroll-behavior: smooth;
+}
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* Force override */
+* {
+  scroll-behavior: smooth !important;
+  
+}
+ul>li{
+  cursor: pointer;
+}
