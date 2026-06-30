@@ -2,7 +2,7 @@ import bgImage from "../assets/bg.png";
 import calatheaImage from "../assets/hero.png";
 import Gold from "../assets/Gold.png";
 import review from "../assets/review.png";
-import Rose from "../assets/Rose.png";
+import Rose from "../assets/rose.png";
 import bag from "../assets/bag.png";
 import TopSellingCard from "../components/TopSellingCard";
 import TrendyHousePlant from "../components/TrendyHousePlant";
@@ -103,6 +103,7 @@ const ProductCard = ({ product }) => {
       )}
 
       <div className={imageFirst ? "lg:pl-4" : "lg:pl-10"}>
+        
         <h3 className="text-xl font-semibold">{product.title}</h3>
         <p className="mt-4 max-w-lg text-sm leading-6 text-white/70">
           {product.description}
@@ -117,7 +118,7 @@ const ProductCard = ({ product }) => {
           </button>
           <div className="flex items-center gap-2">
             <img src={bag} alt="bag" className="w-4 h-4" />
-            <span>Bage</span>
+            <span>Bag</span>
           </div>
         </div>
       </div>
@@ -185,7 +186,7 @@ const prevProduct = () => {
       <div className="relative mx-auto max-w-7xl px-6 pb-24 pt-20 sm:px-8 lg:px-3">
         <section className="grid items-start gap-12 lg:grid-cols-[1fr_380px]">
           <div className="max-w-3xl pl-6">
-            <h1 className="text-5xl font-bold leading-none text-white sm:text-6xl lg:text-7xl">
+            <h1 className="text-5xl font-bold leading-none text-white sm:text-6xl lg:text-7xl mt-30px">
               {hero.title}
             </h1>
 

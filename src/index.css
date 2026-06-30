@@ -1,4 +1,8 @@
 /* Just add this anywhere in your CSS */
+/* src/index.css */
+
+
+
 * {
   scroll-behavior: smooth;
 }
@@ -17,3 +21,4 @@ html {
 ul>li{
   cursor: pointer;
 }
+/* In global CSS or add to DashboardLayout */

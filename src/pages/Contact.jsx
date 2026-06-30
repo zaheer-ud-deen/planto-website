@@ -1,5 +1,6 @@
 // Contact.jsx
 import { FaFacebook, FaInstagram, FaTwitter, FaLinkedin, FaYoutube } from "react-icons/fa";
+import { FiMail, FiPhone, FiClock,FiMapPin } from "react-icons/fi";
 import { useState } from "react";
 
 export default function Contact() {
@@ -44,7 +45,7 @@ export default function Contact() {
               <div className="space-y-6">
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-2xl bg-green-500/20 flex items-center justify-center">
-                    <span className="text-2xl">📍</span>
+                    <span className="text-2xl"><FiMapPin className="text-white/70 hover:text-blue-500 cursor-pointer text-2xl" /></span>
                   </div>
                   <div>
                     <h3 className="text-white font-semibold">Address</h3>
@@ -54,7 +55,7 @@ export default function Contact() {
 
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-2xl bg-green-500/20 flex items-center justify-center">
-                    <span className="text-2xl">📧</span>
+                    <span className="text-2xl"><FiMail className="text-white/70 hover:text-blue-500 cursor-pointer text-2xl" /></span>
                   </div>
                   <div>
                     <h3 className="text-white font-semibold">Email</h3>
@@ -64,7 +65,7 @@ export default function Contact() {
 
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-2xl bg-green-500/20 flex items-center justify-center">
-                    <span className="text-2xl">📞</span>
+                    <span className="text-2xl"><FiPhone className="text-white/70 hover:text-blue-500 cursor-pointer text-2xl" /></span>
                   </div>
                   <div>
                     <h3 className="text-white font-semibold">Phone</h3>
@@ -74,7 +75,7 @@ export default function Contact() {
 
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-2xl bg-green-500/20 flex items-center justify-center">
-                    <span className="text-2xl">⏰</span>
+                    <span className="text-2xl"><FiClock className="text-white/70 hover:text-blue-500 cursor-pointer text-2xl" /></span>
                   </div>
                   <div>
                     <h3 className="text-white font-semibold">Working Hours</h3>
@@ -155,7 +156,7 @@ export default function Contact() {
 
               <button
                 type="submit"
-                className="w-full py-3 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300 transform hover:scale-[1.02]"
+                className="cursor-pointer w-full py-3 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300 transform hover:scale-[1.02]"
               >
                 Send Message →
               </button>

@@ -3,6 +3,10 @@ import { FiChevronDown, FiSearch, FiShoppingBag, FiX } from "react-icons/fi";
 import FiMenu from "../assets/hamburger.svg";
 import logo from "../assets/logo.png";
 import { useState, useRef, useEffect } from "react";
+import { FiUser } from "react-icons/fi";
+import { useCart } from "../context/CartContext";
+import { useNavigate } from "react-router-dom";
+
 
 const navItems = [
   { name: "Home", path: "/" },
@@ -12,12 +16,14 @@ const navItems = [
 ];
 
 const plantCategories = [
-  { name: "Succulents", path: "/plant-type" },
-  { name: "Flowering Plants", path: "/plant-type" },
-  { name: "Foliage Plants", path: "/plant-type" }
+  { name: "Succulents Plants", path: "/SucculentsPlants" },
+  { name: "Indoor Plants", path: "/IndoorPlants" },
+  { name: "Outdoor Plants", path: "/OutdoorPlants" }
 ];
 
 const NavBar = () => {
+  const navigate = useNavigate();
+const { getTotalItems } = useCart();
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const dropdownRef = useRef(null);
@@ -123,11 +129,26 @@ const NavBar = () => {
 
         <div className="flex items-center gap-[19px] text-white/80">
           <button type="button" aria-label="Search" className="grid h-5 w-5 place-items-center">
-            <FiSearch className="h-[17px] w-[17px] stroke-[1.6]" />
+            <FiSearch className="h-[17px] w-[17px] stroke-[1.6] cursor-pointer" />
           </button>
-          <button type="button" aria-label="Cart" className="grid h-5 w-5 place-items-center">
-            <FiShoppingBag className="h-[17px] w-[17px] stroke-[1.6]" />
+          <button 
+  type="button" 
+  aria-label="Cart" 
+  className="grid h-5 w-5 place-items-center relative cursor-pointer"
+  onClick={() => navigate("/cart")}
+>
+  <FiShoppingBag className="h-[17px] w-[17px] stroke-[1.6]" />
+  {getTotalItems() > 0 && (
+    <span className="absolute -top-2 -right-3 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">
+      {getTotalItems()}
+    </span>
+  )}
+</button>
+          <Link to="/signup">
+          <button type="button" aria-label="User" className="grid h-5 w-5 place-items-center">
+          <FiUser className="h-[17px] w-[17px] stroke-[1.6] cursor-pointer" />
           </button>
+          </Link>
           
           {/* Mobile Menu Button */}
           <button 
